@@ -1,0 +1,28 @@
+body {
+    background-color:bisque;
+    margin:20px;;
+
+    #Main-Div {
+        background-color:rgb(68, 0, 131);
+        padding:15px;
+        width:500px;
+        height:200px;
+        border-radius:0.5cm;
+        align-content: center;
+        margin-left:6.9in;
+        margin-top:3in;
+         box-sizing: border-box;
+
+        #percent-div {
+            background-color:red;
+            padding:10px;
+            height:50%;
+            width:60%;
+            border-radius:10px;
+            text-align:center;
+            margin-left:85px;
+            color:white;
+            padding-top:18px;
+        }
+    }
+}

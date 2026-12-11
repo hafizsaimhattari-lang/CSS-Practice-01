@@ -1,0 +1,23 @@
+body{
+    margin:0.6in;
+}
+
+#in-Div {
+
+    background-color:rgb(211, 211, 0);
+    padding:0.5in;
+    border-radius:0.3in;
+    margin:0.2in;
+
+    h1 {
+        text-align:center;
+        color:black;
+        font-size:1in;
+    }
+}
+
+#main-div {
+    background-color:black;
+    padding:0.5in;
+    border-radius:0.2in;
+}

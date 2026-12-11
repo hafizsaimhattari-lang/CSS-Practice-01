@@ -1,0 +1,38 @@
+body{
+
+    margin:20px;
+}
+
+#basic {
+    width:95vw;
+    height:20vh;
+    background-color:rgb(255, 217, 170);
+    padding:1vh;
+    margin-left:2vh;
+    margin-top:2vh;
+    margin-bottom:2vh;
+    border-radius:0.5vw;
+}
+
+.hero {
+    background-color:black;
+    padding:1vh;
+    margin:2vh;
+    border-radius:0.5vw;
+    
+    h1 {
+        text-align:center;
+        color:yellow;
+        
+        
+
+    }
+
+    p {
+        color:white;
+        text-align:center;
+        font-size:2.5vw;
+        line-height:0.0;
+    }
+}
+

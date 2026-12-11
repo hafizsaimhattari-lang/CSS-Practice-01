@@ -1,0 +1,1 @@
+ch = Font ke zero (0) character ki chorai ke hisaab se size dene wali Relative Unit. Text ki lines ko munasib chorai mein rakhne ke liye kaam aati hai.

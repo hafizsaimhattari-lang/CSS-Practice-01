@@ -1,0 +1,17 @@
+body{
+    margin:50px;
+}
+
+#Pixel-Div {
+
+    background-color:maroon;
+    padding:10px;
+    border-radius:10px;
+    margin:5px;
+
+    h1 {
+        text-align:center;
+        color:white;
+        font-size:50px;
+    }
+}

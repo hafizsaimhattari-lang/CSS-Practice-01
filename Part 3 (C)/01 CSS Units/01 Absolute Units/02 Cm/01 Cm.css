@@ -1,0 +1,23 @@
+body{
+    margin:2cm;
+}
+
+#Cm-Div {
+
+    background-color:rgb(211, 211, 0);
+    padding:1cm;
+    border-radius:1cm;
+    margin:0.3cm;
+
+    h1 {
+        text-align:center;
+        color:black;
+        font-size:2cm;
+    }
+}
+
+#main-div {
+    background-color:black;
+    padding:1cm;
+    border-radius:0.5cm;
+}
