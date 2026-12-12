@@ -1,0 +1,42 @@
+div {
+    margin-bottom:20px;
+}
+#div-01 {
+    width:95vw;
+    height:80vh;
+    background : conic-gradient(red , yellow, black, blue, red);
+    
+}
+
+#div-02 {
+    width:1600px;
+    height: 250px;
+    background-image: linear-gradient(to right, #2563eb 0%, #9333ea 35%);
+    margin-left:20px;
+    border-radius:10px;
+
+}
+
+#div-03 {
+    width:1600px;
+    height: 250px;
+    margin-left:20px;
+    border-radius:10px;
+    background-image:linear-gradient(to left, red , 40%, blue, 80%, black);
+}
+
+#div-04 {
+    width:1600px;
+    height: 250px;
+    margin-left:20px;
+    border-radius:10px;
+    background-image:linear-gradient(
+        to right,
+        #0f172a 0% 20%,
+        #fbbf24 20% 40%,
+        #0f172a 40% 60%,
+        #fbbf24 60% 80%,
+        #0f172a 80% 100%
+        
+    )
+}

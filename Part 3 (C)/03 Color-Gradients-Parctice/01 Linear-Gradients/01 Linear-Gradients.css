@@ -1,0 +1,76 @@
+/* top to bottom default*/
+div {
+    margin-bottom:20px;
+}
+
+.div-01 {
+    width:10in;
+    height:7in;
+    
+    background:linear-gradient(red, blue)
+}
+
+/* bottom to top*/
+.div-02 {
+    width:10in;
+    height:7in;
+
+    background:linear-gradient(to top, red, blue)
+}
+
+/* right to left */
+.div-03 {
+    width:10in;
+    height:7in;
+
+    background:linear-gradient(to left, red, blue)
+
+}
+
+/* left to right */
+
+.div-04 {
+    width:10in;
+    height:7in;
+
+    background:linear-gradient(to right, red 60%, yellow)
+}
+
+/* ----------------  diagonally --------------- */
+
+    /* right bottom */
+
+.div-05 {
+    height:7in;
+    width: 10in;
+    background:linear-gradient(to right bottom , red, yellow, black);
+    
+}
+
+    /* left bottom */
+#div-06 {
+    height:7in;
+    width: 10in;
+    background:linear-gradient(to left bottom , red, yellow, black);
+}
+
+
+#div-07 {
+    /* right top */
+
+    height:7in;
+    width: 10in;
+    background:linear-gradient(to right top , red, yellow, black);
+    
+}
+
+#div-07 {
+    /* left top */
+
+    height:7in;
+    width: 10in;
+    background:linear-gradient(to left top , red, yellow, black);
+    
+    
+}
+
