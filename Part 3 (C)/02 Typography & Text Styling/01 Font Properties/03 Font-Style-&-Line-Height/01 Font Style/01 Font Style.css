@@ -1,0 +1,33 @@
+body {
+    margin:20px;
+}
+.description {
+    font-size:40px;
+    text-align:center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight:700;
+    color:red;
+    letter-spacing:2px;
+    font-style:oblique;
+}
+
+div {
+    
+    border:1px solid black;
+    border-radius:10px;
+}
+
+.description-02 {
+    font-size:40px;
+    text-align:center;
+    font-family:Gilroy;
+    font-weight:700;
+    color:red;
+    letter-spacing:2px;
+    font-style:italic;
+
+}
+
+p {
+    line-height:10px;
+}

@@ -1,0 +1,9 @@
+#first-para {
+        word-spacing: 10px;
+        letter-spacing: 5px;;
+    }
+
+#second-para {
+        letter-spacing: 5px;;
+        word-spacing: 10px;
+}

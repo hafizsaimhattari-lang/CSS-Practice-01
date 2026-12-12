@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap');
+
+@font-face {
+    font-family: ggg;
+    src: url(https://fonts.gstatic.com/s/changaone/v22/xfu20W3wXn3QLUJXhzq42ATSu5_f.woff2) format('woff2');
+}
+
+@font-face {
+    font-family: atjan;
+    src: url(./NeueMachina-Regular.woff2);
+}
+
+
+
+h1 {
+    font-family: "Changa One";
+    font-family: "ggg";
+    font-weight: 200;
+    letter-spacing: 2px;
+    text-align:center;
+}
+
+h2 {
+    font-family: atjan;
+    font-weight: 900;
+    text-align:center;
+    color:red;
+}
