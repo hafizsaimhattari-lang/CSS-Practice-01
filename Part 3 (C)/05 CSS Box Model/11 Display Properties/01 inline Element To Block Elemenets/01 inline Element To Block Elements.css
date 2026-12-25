@@ -1,0 +1,128 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111827;
+    font-family: poppins;
+    padding: 40px 20px;
+}
+
+main {
+    width:100%;
+    max-width:750px;
+    margin: 0px auto;
+    padding:10px;
+
+
+    #main-heading {
+        color:#FACC15;
+        font-size: 45px;
+        margin: 0px 0px 2px;
+    }
+
+    #top-para {
+        color:#9ca3af;
+        letter-spacing: 1.5px;
+        font-size: 25px;
+        margin: 2px 0px 20px;
+        font-weight:500;
+    }
+
+
+    #Departures-Section {
+        
+        a {
+            background-color: #FACC15;
+            text-decoration: none;
+            width: 100%;
+            max-width: 100%;
+            display: block;
+            padding: 25px;
+            color:#111827;
+            font-size: 25px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            border-radius: 7px;
+            margin: 0px 0px 20px;
+        }
+
+        a i {
+            font-size: 30px;
+            vertical-align:baseline;
+            color:#111827;
+        }
+    }
+
+    #Arrivals-Section {
+
+        a {
+            background-color: #FACC15;
+            text-decoration: none;
+            width: 100%;
+            max-width: 100%;
+            display: block;
+            padding: 25px;
+            color:#111827;
+            font-size: 25px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            border-radius: 7px;
+            margin: 20px 0px 20px;
+        }
+
+        a i {
+            font-size: 30px;
+            vertical-align:baseline;
+            color:#111827;
+        }
+    }
+
+    #Baggage-Claim-Section {
+
+        a {
+            background-color: #FACC15;
+            text-decoration: none;
+            width: 100%;
+            max-width: 100%;
+            display: block;
+            padding: 25px;
+            color:#111827;
+            font-size: 25px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            border-radius: 7px;
+            margin: 20px 0px 20px;
+        }
+
+        a i {
+            font-size: 30px;
+            vertical-align:baseline;
+            color:#111827;
+        }
+    }
+
+    #button-Information-Desk {
+
+        a {
+            background-color:none;
+            text-decoration: none;
+            width: 100%;
+            max-width: 250px;
+            text-align: center;
+            display: block;
+            padding: 10px 10px;
+            color:yellow;
+            font-size: 20px;
+            border: 1px solid yellow;
+            letter-spacing: 1px;
+            border-radius: 7px;
+            margin: 30px auto;
+        }
+
+        
+
+    }
+}

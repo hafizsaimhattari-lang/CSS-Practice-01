@@ -1,0 +1,19 @@
+
+
+body {
+    font-family: Poppins;
+    width:100%;
+    max-width: 700px;
+    margin: 10px auto;
+    padding:20px;
+}
+
+p {
+    font-size: 25px;
+
+    span {
+        padding: 30px 30px;
+        border: 3px solid black;
+        margin: 10px 10px;
+    }
+}

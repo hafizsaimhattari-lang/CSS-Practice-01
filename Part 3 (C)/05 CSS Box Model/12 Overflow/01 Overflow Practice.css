@@ -1,0 +1,514 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Poppins;
+    padding: 22px 16px;
+    background-color: #0B1020;
+
+    #main-structure {
+        width: 100%;
+        max-width: 1800px;
+        margin: 0px auto;
+    }
+
+    header {
+        background-image: linear-gradient(120deg, #17223d, #2a2050);
+        margin: 10px auto 20px;
+        width: 100%;
+        border-radius: 10px;
+        padding: 22px 26px;
+        border-left: 7px solid #BBA3FF;
+        border-right: 7px solid #BBA3FF;
+
+        h1 {
+            color: white;
+            font-size: 36px;
+        }
+
+        p {
+            color: #C4B5FD;
+        }
+    }
+
+    main {
+        width: 100%;
+        margin: 0px auto;
+
+        .para {
+            color: #AEBBD0;
+        }
+
+        section {
+            background-color: #151E30;
+        }
+    }
+}
+
+
+#row-01 {
+    width: 100%;
+    margin-bottom: 20px;
+
+    #system-alert-visible {
+        display: inline-block;
+        width: 49%;
+        padding: 15px 20px 20px 20px;
+        margin-right: 1.7%;
+        border-radius: 10px;
+        outline: 2px solid #303C59;
+        vertical-align: top;
+
+        h2 {
+            color: white;
+            margin-bottom: 20px;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+
+        #inner-h2-1 {
+            display: inline-block;
+            color: #C4B5FD;
+            background-color: #34305C;
+            padding: 0px 5px;
+            border-radius: 5px;
+            font-size: 20px;
+            text-align: center;
+            vertical-align: middle;
+            margin-right: 3px;
+        }
+
+        #online-line-div {
+            width: 97%;
+            height: 70px;
+            outline: 2px solid #BBA3FF;
+            background-color: #0D1526;
+            margin: 5px auto 80px;
+            padding: 10px;
+            border-radius: 10px;
+            overflow: visible;
+        }
+
+        .line {
+            font-size: 20px;
+            color: white;
+            font-weight: 500;
+        }
+
+        .online {
+
+            color: #52E7B7;
+
+        }
+        .warning {
+            color: #FCD34D;
+        }
+        .gg1 {
+            margin-top: -2px;
+        }
+        .gg2 {
+            margin-top: 2px;
+        }
+    }
+
+    #game-poster-hidden {
+        display: inline-block;
+        width: 100%;
+        max-width: 49%;
+        vertical-align: top;
+        padding: 15px 20px 20px 20px;
+        outline: 2px solid #303C59;
+        border-radius: 10px;
+
+        #heading {
+            color: white;
+            margin-bottom: 20px;
+            text-align: center;
+            letter-spacing: 1px;
+
+            #inner-h2-2 {
+                display: inline-block;
+                color: #C4B5FD;
+                background-color: #34305C;
+                padding: 0px 5px;
+                border-radius: 5px;
+                font-size: 20px;
+                text-align: center;
+                vertical-align: middle;
+                margin-right: 3px;
+            }
+        }
+
+        #neon-run {
+            width: 97%;
+            height: 70px;
+            outline: 2px solid #BBA3FF;
+            background-color: #0D1526;
+            margin: 5px auto 80px;
+            padding: 10px;
+            border-radius: 10px;
+            overflow: hidden;
+
+            h2, p {
+
+                color: white;
+
+            }
+
+            .level-1 {
+                margin-top: -3px;
+                font-weight: 600;
+            }
+        }
+    }
+}
+
+
+/* row 2 starting */
+
+#row-2 {
+    width: 100%;
+    margin-bottom: 20px;
+
+    #diagnostics-scroll {
+        display: inline-block;
+        width: 49%;
+        padding: 15px 20px 20px 20px;
+        margin-right: 1.7%;
+        border-radius: 10px;
+        outline: 2px solid #303C59;
+        vertical-align: top;
+        min-height: 360px;
+
+        h2 {
+            color: white;
+            margin-bottom: 20px;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+
+        .inner-h2-01 {
+            display: inline-block;
+            color: #C4B5FD;
+            background-color: #34305C;
+            padding: 0px 5px;
+            border-radius: 5px;
+            font-size: 20px;
+            text-align: center;
+            vertical-align: middle;
+            margin-right: 3px;
+        }
+
+        div {
+            background-color: #0D1526;
+            width: 99%;
+            margin: 0px auto 20px;
+            padding: 10px 20px 30px;
+            border-radius: 7px;
+            outline: 2px solid #C4B5FD;
+            overflow: scroll;
+
+            .same {
+
+                color: white;
+
+                font-size: 20px;
+
+            }
+            .oo {
+                color: #52E7B7;
+            }
+        }
+    }
+
+    #activity-log-auto {
+        display: inline-block;
+        width: 100%;
+        max-width: 49%;
+        vertical-align: top;
+        padding: 15px 20px 20px 20px;
+        outline: 2px solid #303C59;
+        border-radius: 10px;
+        min-height: 360px;
+
+        h2 {
+            color: white;
+            margin-bottom: 20px;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+
+        .inner-h2-02 {
+            display: inline-block;
+            color: #C4B5FD;
+            background-color: #34305C;
+            padding: 0px 5px;
+            border-radius: 5px;
+            font-size: 20px;
+            text-align: center;
+            vertical-align: middle;
+            margin-right: 3px;
+        }
+
+        #short-log {
+            background-color: #0D1526;
+            margin: 10px auto;
+            width: 100%;
+            border-radius: 5px;
+            padding: 10px 10px;
+            outline: 1px solid #C4B5FD;
+
+            .inner-short-log-para {
+
+                color: white;
+
+                margin-bottom: 5px;
+
+            }
+            hr {
+                border-radius: 20px;
+            }
+        }
+
+        #long-log {
+            background-color: #0D1526;
+            margin: 10px auto 15px;
+            height: 100px;
+            width: 100%;
+            border-radius: 5px;
+            padding: 10px 10px;
+            outline: 1px solid #C4B5FD;
+            overflow: auto;
+
+            hr {
+                border-radius: 20px;
+                margin-top: 5px;
+                margin-bottom: 5px;
+            }
+
+            p {
+
+                color: white;
+
+            }
+        }
+    }
+}
+
+
+/* row 03 starting */
+
+#row-3 {
+    width: 100%;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #2D3B55 ;
+    padding-bottom: 30px;
+
+    #game-cartridges-horizontal-scroll {
+        display: inline-block;
+        width: 49%;
+        padding: 15px 20px 20px 20px;
+        margin-right: 1.7%;
+        border-radius: 10px;
+        outline: 2px solid #303C59;
+        vertical-align: top;
+        min-height: 339px;
+
+        h2 {
+            color: white;
+            margin-bottom: 20px;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+
+        .inner-h2-001 {
+            display: inline-block;
+            color: #C4B5FD;
+            background-color: #34305C;
+            padding: 0px 5px;
+            border-radius: 5px;
+            font-size: 20px;
+            text-align: center;
+            vertical-align: middle;
+            margin-right: 3px;
+        }
+
+        #main-scroll-section {
+            background-color: #0D1526;
+            width: 99%;
+            margin: 0px auto 20px;
+            padding: 10px 20px 30px;
+            border-radius: 7px;
+            outline: 2px solid #C4B5FD;
+            overflow-x: auto;
+
+            #inner-div-of-main {
+                width: 1370px;
+
+                .box {
+                    display: inline-block;
+                    width: 250px;
+                    height: 140px;
+                    vertical-align: top;
+                    outline: 2px solid white;
+                    margin: 10px 8px 0px 8px;
+                    border-radius: 7px;
+                    color: white;
+                    padding: 14px;
+                }
+
+                .headings-game {
+                    font-size: 30px;
+                    margin-top: 5px;
+                    margin-bottom: 10px;
+                    letter-spacing: 1px;
+                }
+
+                .line {
+                    width: 70%;
+                    height: 10px;
+                    border-radius: 10px;
+                }
+
+                #game-1 {
+                    background-color: #692FCB;
+                    color: white;
+                    .line-game-1 {
+                        background-color: #AA8AE0;
+                    }
+                }
+
+                #game-2 {
+                    color: white;
+                    background-color: #A41852;
+                    .line-game-2 {
+                        background-color: #CD7D9E;
+                    }
+                }
+
+                #game-3 {
+                    color: white;
+                    background-color: #12536E;
+                    .line-game-3 {
+                        background-color: #76A5BC;
+                    }
+                }
+
+                #game-4 {
+                    color: white;
+                    background-color: #146132;
+                    .line-game-4 {
+                        background-color: #7BA88D;
+                    }
+                }
+
+                #game-5 {
+                    color: white;
+                    background-color: #9F480B;
+                    .line-game-5 {
+                        background-color: #C89876;
+                    }
+                }
+            }
+        }
+    }
+
+
+    /* box 02 styling start */
+
+    #Leaderboard-vertical-scroll {
+        display: inline-block;
+        width: 100%;
+        max-width: 49%;
+        vertical-align: top;
+        padding: 15px 20px 20px 20px;
+        outline: 2px solid #303C59;
+        border-radius: 10px;
+        min-height: 339px;
+
+        h2 {
+            color: white;
+            margin-bottom: 20px;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+
+        .inner-h2-002 {
+            display: inline-block;
+            color: #C4B5FD;
+            background-color: #34305C;
+            padding: 0px 5px;
+            border-radius: 5px;
+            font-size: 20px;
+            text-align: center;
+            vertical-align: middle;
+            margin-right: 3px;
+        }
+
+        #Verticalscroll-overflow-y {
+            background-color: #0D1526;
+            width: 99%;
+            height: 170px;
+            margin: 0px auto 20px;
+            padding: 10px 20px 30px;
+            border-radius: 7px;
+            outline: 2px solid #C4B5FD;
+            overflow-y: auto;
+            overflow-x: hidden;
+            
+
+            #inner-Verticalscroll-overflow {
+                p {
+                    font-size: 25px;
+                    font-weight: 600;
+                    padding: 7px 0;
+                    border-bottom: 2px solid #2D3B55;
+
+                    .rank {
+                        color: #C4B5FD;
+                        display: inline-block;
+                        width: 45px;
+                    }
+
+                    .names {
+                        color: white;
+                        width: 50%;
+                        display: inline-block;
+                    }
+
+                    .score {
+
+                        color: #6EE7B7;
+
+                    }
+                }
+            }
+        }
+
+        .vertical-scrolling-para {
+            margin-top: 15px;
+        }
+    }
+}
+
+/* Basic responsiveness using learned CSS only */
+#row-01 section,
+#row-2 section,
+#row-3 section {
+    min-width: 280px;
+}
+
+footer {
+    padding:15px 0px;
+
+    p {
+        font-size: 25px;
+        color:#AEBBD0;
+        text-align: center;
+    }
+}
+
+

@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: poppins;
+    background-color: #0E0E14;
+    padding: 20px;
+}
+main {
+    Width :100%;
+    max-width: 600px;
+    background-color: #15151C;
+    padding: 15px;
+    border-radius: 7px;
+    margin: 10px auto;
+
+    .main-para {
+        color:white;
+        letter-spacing: 1px;
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .last-para {
+        margin-bottom: 10px;
+    }
+}
+
+#main-heading {
+    color:#E8A0BF;
+    letter-spacing: 1px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid white;
+    width: fit-content;
+    margin-bottom: 15px;
+    font-size: 35px;
+
+    i {
+        font-size: 35px;
+        vertical-align: baseline;
+    }
+}
+
+#scrolling-container {
+    background-color: #22222C;
+    Width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    margin-bottom: 20px;
+
+    #inner-container {
+
+        width:max-content;
+        margin: 0px auto;
+
+        i {
+            font-size: 50px;;
+            color:white;
+        }
+
+        .disk {
+            width:150px;
+            background-color: #30303C;
+            height:auto;
+            display: inline-block;
+            border-radius: 5px;
+            padding:10px;
+            margin: 5px;
+            vertical-align: top;
+
+            h3, p {
+                color:white;
+                margin-bottom: 5px;
+            }
+        }
+
+        .icon-disk {
+            width:100%;
+            height:120px;
+            text-align: center;
+            line-height: 140px;
+            border-radius: 5px;
+            margin-bottom: 10px ;
+        }
+
+        .Midnight-color {
+           background-image: linear-gradient(135deg, #B55D81, #4D2B69);  
+        }
+
+        .Golden-color {
+            background-image: linear-gradient(135deg, #E9A462, #8B423C);
+        }
+
+        .Ocean-color {
+            background-image: linear-gradient(135deg, #569C9A, #234D68);
+        }
+
+        .Wild-color {
+            background-image: linear-gradient(135deg, #B3B75D, #546E37);
+        }
+
+    }
+    
+
+}

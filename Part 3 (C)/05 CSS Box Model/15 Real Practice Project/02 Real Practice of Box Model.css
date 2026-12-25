@@ -1,0 +1,258 @@
+/* Base layout */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #F4F2EB;
+            color: #233B32;
+            font-family: Poppins, Arial, sans-serif;
+            line-height: 1.6;
+            padding: 18px;
+        }
+
+        .page {
+            width: 100%;
+            max-width: 1080px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        .site-header {
+            padding: 16px 0;
+            border-bottom: 1px solid #D6D9D0;
+            text-align: center;
+        }
+
+        .brand, .site-nav {
+            display: inline-block;
+            width: 96%;
+            max-width: 450px;
+            vertical-align: middle;
+        }
+
+        .brand {
+            font-size: 22px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            text-align: left;
+        }
+
+        .brand span {
+            color: #A56D3C;
+        }
+
+        .site-nav {
+            text-align: right;
+        }
+
+        .site-nav a {
+            display: inline-block;
+            color: #233B32;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            margin: 3px 8px;
+            padding: 5px 0;
+        }
+
+        .site-nav a:hover {
+            color: #8B582C;
+            text-decoration: underline;
+        }
+
+        /* Introduction */
+        .intro {
+            max-width: 760px;
+            margin: 30px auto 24px;
+            text-align: center;
+            padding: 0 10px;
+        }
+
+        .eyebrow {
+            color: #8B582C;
+            font-weight: 600;
+            letter-spacing: 2px;
+            font-size: 12px;
+            margin-bottom: 9px;
+        }
+
+        .intro h1 {
+            font-size: 42px;
+            line-height: 1.18;
+            font-weight: 700;
+            letter-spacing: -0.8px;
+            margin-bottom: 13px;
+        }
+
+        .intro .subtitle {
+            font-size: 16px;
+            color: #58635B;
+        }
+
+        /* Photograph */
+        .retreat-photo {
+            background-color: #FFFFFF;
+            padding: 9px;
+            border-radius: 17px;
+            box-shadow: 0 3px 8px rgba(39, 49, 40, 0.08),
+                        0 14px 28px -7px rgba(39, 49, 40, 0.20);
+            margin-bottom: 22px;
+        }
+
+        .retreat-photo img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .retreat-photo figcaption {
+            color: #58635B;
+            font-size: 12px;
+            padding: 10px 8px 3px;
+        }
+
+        /* Stay highlights */
+        .highlights {
+            background-color: #233B32;
+            color: #FFFFFF;
+            padding: 13px 10px;
+            border-radius: 13px;
+            text-align: center;
+            box-shadow: 0 4px 0 #142A23;
+            margin-bottom: 24px;
+        }
+
+        .highlight {
+            display: inline-block;
+            width: 94%;
+            max-width: 280px;
+            margin: 5px 1%;
+            padding: 8px 10px;
+            vertical-align: top;
+        }
+
+        .highlight h2 {
+            color: #E2BE90;
+            font-size: 12px;
+            letter-spacing: 1.2px;
+            font-weight: 600;
+            margin-bottom: 3px;
+        }
+
+        .highlight p {
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        /* Two columns, naturally wrapping on small screens */
+        .details-row {
+            text-align: center;
+            margin: 0 auto 20px;
+        }
+
+        .story, .rate-card {
+            display: inline-block;
+            width: 96%;
+            margin: 8px 1%;
+            vertical-align: top;
+            text-align: left;
+        }
+
+        .story {
+            max-width: 565px;
+            padding: 18px 12px;
+        }
+
+        .story h2 {
+            font-size: 29px;
+            line-height: 1.25;
+            margin-bottom: 10px;
+        }
+
+        .story p {
+            color: #58635B;
+            font-size: 15px;
+            margin-bottom: 17px;
+        }
+
+        .amenities {
+            list-style: none;
+            border-top: 1px solid #D6D9D0;
+            padding-top: 12px;
+        }
+
+        .amenities li {
+            display: inline-block;
+            color: #233B32;
+            background-color: #E5E9E0;
+            border: 1px solid #D0D9CD;
+            border-radius: 20px;
+            padding: 6px 12px;
+            margin: 4px 4px 4px 0;
+            font-size: 13px;
+        }
+
+        /* Nightly rate */
+        .rate-card {
+            max-width: 335px;
+            background-color: #FFFFFF;
+            border: 1px solid #D6D9D0;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 6px 18px rgba(39, 49, 40, 0.12);
+        }
+
+        .rate-card .rate-label {
+            color: #58635B;
+            font-size: 13px;
+            margin-bottom: 4px;
+        }
+
+        .rate-card .price {
+            color: #233B32;
+            font-size: 28px;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .rate-card .per-night {
+            color: #58635B;
+            font-size: 12px;
+            font-weight: 400;
+        }
+
+        .rate-card .rate-note {
+            color: #58635B;
+            font-size: 13px;
+            margin: 9px 0 18px;
+        }
+
+        .stay-button {
+            display: block;
+            background-color: #A66D3D;
+            color: #FFFFFF;
+            text-decoration: none;
+            text-align: center;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 9px;
+            padding: 12px 10px;
+            box-shadow: 0 4px 0 #744722;
+        }
+
+        .stay-button:hover {
+            background-color: #8B582C;
+        }
+
+        .site-footer {
+            text-align: center;
+            color: #58635B;
+            border-top: 1px solid #D6D9D0;
+            padding: 15px 0 3px;
+            font-size: 12px;
+        }

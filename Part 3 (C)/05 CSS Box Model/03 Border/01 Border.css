@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color:#e2e8f0;
+    margin:10px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.card  {
+    width: 340px;
+    background-color: white;
+    margin:50px auto;
+    border-width: 2px;
+    border-style:solid ;
+    border-color: #cbd5e1;
+    border-radius: 12px;;
+
+    .card-header {
+        background-color: #111827;
+        padding:30px 20px 20px 20px;
+        border-radius: 12px 12px 0 0;
+        margin-bottom: 10px;;
+        border-bottom-style:solid ;
+        border-bottom-width:5px;
+        border-bottom-color:goldenrod;  
+
+        h1, p {
+            text-align: center;
+            color:white;
+        }
+
+    }
+
+    .card-body {
+        padding:15px 20px 20px 20px;
+
+        .plan {
+            color:#64748b;
+            letter-spacing: 3px;;
+            margin-bottom: 5px;;
+            font-size: 18px;
+        }
+
+        h2 {
+            font-size: 50px;
+            margin-right: -2px;
+
+            span {
+                font-size: 18px;;
+                vertical-align: baseline;
+                color:gray;
+                font-weight: normal;
+            }
+
+        }
+
+        hr {
+            margin-bottom: 15px;;
+            border-radius: 3px;
+        }
+
+        .features {
+            
+            p {
+                margin-bottom: 10px;;
+                font-size: 18px;
+            }
+        }
+
+        .offer {
+            background-color:  #fffbeb;
+            color:#92400e;
+
+            padding:10px;
+            text-align: center;
+            border-radius: 5px;
+            border: 2px dotted goldenrod;
+            letter-spacing: 2px;
+            font-weight: bold;
+            margin: 0 0 10px 0;
+        }
+
+        button {
+            background-color: #111827;
+            border:2px solid goldenrod;
+            color:white;
+            padding:10px 81px;
+            font-size: larger;
+            text-align: center;
+            font-family:poppins, serif;
+            border-radius: 5px;
+
+        }
+    }
+}

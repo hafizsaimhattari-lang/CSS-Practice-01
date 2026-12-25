@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Shadows+Into+Light&display=swap');
+
+@font-face {
+    font-family: ggg;
+    src: url(./Beautiful\ People\ Personal\ Use.ttf);
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body {
+    letter-spacing: 3px;;
+    background-color: #f1f5f9;
+}
+
+header h1 {
+    background-color:#0f172a;
+    color:White;
+    text-align: center;
+    padding:10px;
+    text-transform:capitalize;
+    font-family: Poppins;
+    font-style: italic;
+    
+}
+
+main {
+
+    .hero{
+        background-image: linear-gradient(to right, #312e81, #9333ea);
+        width: auto;
+        height:350px;
+        padding-top:80px;
+        margin-bottom:20px;
+
+        h1, p {
+            text-align: center;
+            color:white;
+            font-family: ggg;
+            font-size: 50px;
+            
+
+        }
+    }
+
+    .about {
+        margin-bottom:35px;
+        h2, p {
+            text-align: center;
+            font-family: Poppins;
+        }
+    }
+
+    .services {
+        text-align: center;
+
+        h2 {
+            font-family: ggg;
+            margin-bottom: 10px;;
+            text-decoration: underline;
+        }
+
+        .card1 {
+            background-color: skyblue;
+            width: auto;
+            height:120px;
+            margin-left:200px;
+            margin-right:200px;
+            font-family: Poppins;
+            border-radius: 10px;
+
+            h3 {
+                padding-top: 35px;
+                font-size: 30px;
+            }
+        
+        }
+
+        .card2 {
+            background-color: green;
+            color:bisque;
+            width: auto;
+            height:120px;
+            margin-left:200px;
+            margin-right:200px;
+            margin-top: 15px;
+            font-family: Poppins;
+            border-radius: 10px;;
+
+            h3 {
+                padding-top: 35px;
+                font-size: 30px;
+            }
+        }
+    }
+
+    
+}
+
+footer {
+        background-color: #0f172a;
+        padding:20px;
+        margin-top: 40px;
+        p {
+            text-align: center;
+            font-size: 35px;
+            color:aliceblue;
+
+        
+        }
+        
+    }

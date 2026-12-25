@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: poppins;
+}
+
+#main-body-of-page {
+
+
+    #header {
+
+        background-color: #0F2925;
+        text-align: center;
+        padding: 25px 25px 40px;
+        
+        h1, nav a {
+
+        color:white; 
+
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+            letter-spacing: 1px;;
+        }
+        nav {
+            
+            a {
+                text-decoration: none;
+                margin: 0px 12px;
+            }
+
+            
+        }
+
+    }
+
+    main {
+
+        /* exploration section */
+
+        #exploration {
+
+            #explore-heading {
+
+                background-image: linear-gradient(
+                to right, #0f2925, #0d9488, #0f2925);
+                padding: 40px 20px 140px;
+                margin:-10px 0px 0px;
+
+
+                h2, p {
+                    color:white;
+                    text-align: center;
+                }
+
+                h2 {
+                    font-size: 50px;
+                    margin-bottom: 12px;
+                }
+
+                p {
+                    font-size: 25px;
+                    letter-spacing: 1px;
+                    font-weight: 500;
+                }
+
+            }
+
+            #explore-ref {
+
+                background-color: white;
+                border: 2px solid #b8d4ce;
+                width:1000px;
+                height:auto;
+                margin:-100px auto 40px;
+                text-align: center;
+                border-radius: 15px;
+                padding: 35px 20px;
+
+                h2 {
+                    font-size: 35px;
+                    margin-bottom: 10px;
+                    color:#134E4A;
+                    letter-spacing: 0.5px;
+                }
+
+                p {
+                    font-size: 20px;
+                }
+
+                #para-1, #para-2 {
+                    margin-bottom: 8px;
+                }
+
+                
+                a{
+                    text-decoration: none;
+                    background-color: #EA580C;
+                    font-size: 25px;
+                    color:white;
+                    padding:12px 25px;
+                    margin-top: 20px;
+                    display: block;
+                    border-radius: 10px;
+                    letter-spacing: 1px;
+                }
+            }
+
+
+
+        }
+
+        /* desinations section */
+
+        #destinations {
+            
+            /* heading */
+
+            h2 {
+                text-align: center;
+                margin-bottom: 25px;
+                margin-left: auto;
+                margin-right: auto;
+                width:400px;
+                font-size: 35px;
+                letter-spacing: 1px;
+                color:#0a3d39;
+
+            }
+
+            /* img-01-switzerland */
+
+            #img-01-switzerland {
+
+                width:100%;
+                max-width:1400px;
+                background-color: white;
+                border: 2px solid #b8d4ce;
+                padding: 20px;
+                margin: 0px auto 20px;
+                border-radius: 10px;
+
+
+
+                figure {
+
+                    img {
+                        width: 100%;
+                        height: auto;
+                        border-radius: 10px;
+                        margin-bottom: 15px;
+                    }
+                }
+
+                h3 {
+                    font-size:25px;
+                    margin-bottom: 10px;
+                    letter-spacing: 1px;
+                    color:#0a3d39;
+                }
+            }
+
+            #img-02-maldives {
+                
+                width:100%;
+                max-width:1400px;
+                background-color: white;
+                border: 2px solid #b8d4ce;
+                padding: 20px;
+                margin: 0px auto 30px;
+                border-radius: 10px;
+
+                figure {
+
+                    img {
+                        width: 100%;
+                        height: auto;
+                        border-radius: 10px;
+                        margin-bottom: 15px;
+                    }
+                }
+
+                h3 {
+                    font-size:25px;
+                    margin-bottom: 10px;
+                    letter-spacing: 1px;
+                    color:#0a3d39;
+                }
+            }
+
+
+        }
+    }
+
+
+    footer {
+
+        p {
+            background-color: #0F2925;
+            color:white;
+            text-align: center;
+            padding: 25px;
+            font-size: 20px;
+            letter-spacing: 1px;
+        }
+    }
+
+}

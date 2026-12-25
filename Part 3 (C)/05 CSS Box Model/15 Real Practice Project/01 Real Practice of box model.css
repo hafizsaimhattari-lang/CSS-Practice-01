@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5F4EE;
+    font-family: poppins;
+    padding:20px;
+}
+
+.page {
+    width: 100%;
+    max-width: 1080px;
+    margin: 10px auto;
+}
+
+.masthead {
+    text-align: center;
+    margin: 0px 0px 20px;
+    padding: 16px 0 20px;
+    width: 100%;
+    border-top: 4px solid #191B22;
+
+    p {
+        color:#65686C;
+        font-weight: 500;
+        letter-spacing: 2px;
+    }
+}
+
+.brand {
+    
+    display: inline-block;
+    width: 100%;
+    max-width: 600px;
+    vertical-align: middle;
+    text-align: left;
+
+    h1 {
+        font-size: 55px;
+        font-family: Georgia, serif;
+        letter-spacing: 1.5px;
+
+        span {
+            color:#2447D8;
+        }
+
+        
+    }
+}
+
+.issue {
+    display: inline-block;
+    width: 96%;
+    max-width: 300px;
+    vertical-align: middle;
+    font-size: larger;
+}
+
+/* ---------------------------------------------------------------------------------- */
+/* magazine-nav */
+
+.magazine-nav  {
+    width: 100%;
+    margin: 10px 0px 30px;
+    text-align: center;
+    background-color: #2447D8;
+    border-radius: 10px;
+    border-bottom: 5px solid #1833A8;
+    text-align: center;
+
+    a {
+        text-decoration: none;
+        color:white;
+        font-weight: 500;
+        padding:15px 15px;
+        display: inline-block;
+        margin: 5px;
+        letter-spacing: 1px;
+        text-align: center;
+    }
+
+    a:hover  {
+        background-color:#1833A8;
+        border-radius: 10px;
+    }
+}
+
+/* ---------------------------------------------------------------------------------- */
+/* main section */
+
+.editorial-spread {
+    text-align: center;
+    margin: 20px 0px 30px;
+    width: 100%;
+
+
+    .lead-story, .cover-photo, .issue-list {
+        display: inline-block;
+        vertical-align: top;
+        text-align: left;
+        margin: 10px 20px;
+    }
+
+    .lead-story {
+
+        max-width:300px;
+
+        .section-label {
+            color:#2447D8;
+            font-weight: 600;
+            font-size: 20px;
+            margin: 0px 0px 10px;
+        }
+
+        h2 {
+            font-family: Georgia, serif;
+            font-size: 45px;
+            margin: 0px 0px 10px;
+            letter-spacing: 1px;
+        }
+
+        .deck {
+            font-weight: 600;
+            letter-spacing: 1px;
+             margin: 0px 0px 10px;
+        }
+
+        .description {
+            color: #53585F;
+            margin: 0px 0px 15px;
+        }
+
+        .byline {
+            color: #65686C;
+            border-top: 1px solid #CBCAC4;
+            padding-top:15px;
+            margin: 19px 0 18px;
+            font-size: 18px;
+        }
+
+        .read-link {
+            color:black;
+            font-size: 18px;
+        }
+
+        .read-link:hover {
+            color:white;
+            background-color: black;
+            padding:4px;
+            border-radius: 5px;
+        }
+    }
+
+    .cover-photo {
+        text-align: center;
+
+        img {
+        max-width: 360px;
+        width: 100%;
+        display: block;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 8px 8px 0 #2447D8;
+        margin-bottom: 10px;
+        }
+
+        figcaption{
+            color:#65686C;
+        }
+    }
+
+   
+
+    .issue-list {
+
+        max-width: 280px;
+        border-left: 1px solid #CBCAC4;
+        padding: 4px 0 0 20px;
+
+        h2 {
+            font-size: 20px;
+            margin-bottom:10px;
+        }
+
+        .brief {
+            border-top: 1px solid #CBCAC4;
+            padding: 13px 0 16px;
+
+            .topic {
+                color:#2447D8;
+                font-weight: 700;
+                letter-spacing: 1px;
+                font-size: 15px;
+                margin-bottom: 5px;
+            }
+
+            h3 {
+                font-family: Georgia, serif;
+                font-size: 23px;
+                letter-spacing: 1px;
+                margin-bottom: 8px;
+            }
+
+            .summary {
+                color: #53585F;
+            }
+        }
+
+    }
+}
+
+.editors-note {
+
+    background-color: #E4E9FF;
+    padding:22px;
+    border-radius: 10px;
+    border-left: 5px solid #2447D8;
+    margin: 10px 0px 30px;
+
+    .section-label {
+        color:#2447D8;
+        font-weight: 700;
+        font-size: 17px;
+        letter-spacing: 0.5px;
+        margin-bottom: 10px;
+    }
+
+    blockquote {
+        font-family: Georgia, serif;
+        font-size: 25px;
+        margin-bottom: 10px;
+    }
+
+    .note {
+        color: #53585F;
+        font-size: larger;
+    }
+}
+
+/* ---------------------------------------------------------------------------------- */
+/* footer section */
+
+.site-footer {
+    padding:15px;
+    font-size: 20px;
+    border-top: 1px solid #CBCAC4;
+    text-align: center;
+    letter-spacing: 1px;
+    color:#53585F;
+}

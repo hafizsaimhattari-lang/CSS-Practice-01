@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>01 Overflow Practice</title>
+    <link rel="stylesheet" href="./01 Overflow Practice.css">
+</head>
+<body>
+    <div id="main-structure">
+
+    <header>
+        <h1>PIXEL ARCADE</h1>
+        <p>
+            SYSTEM 08 / OVERFLOW LAB / SIX TRAINING MODULES
+        </p>
+    </header>
+
+    <main>
+
+        <div id="row-01">
+            
+            <section id="system-alert-visible">
+
+            <h2><span id="inner-h2-1">01</span> System Alert - Visible</h2>
+
+            <div id="online-line-div">
+                <p class="line online">SYSTEM ONLINE</p>
+                <p class="line gg1">Loading game library...</p>
+                <p class="line gg2">Player Connected.</p>
+                <p class="line warning">Ready to Play</p>
+            </div>
+
+            <p class="para">
+                The extra lines are visible outside the fixed-height box.
+            </p>
+        </section>
+
+        <section id="game-poster-hidden">
+
+            <h2 id="heading"><span id="inner-h2-2">02</span> Game  Poster - Hidden</h2>
+
+            <div id="neon-run">
+                <h2>NEON RUN</h2>
+                <p class="level-1">LEVEL 01 / GAME POSTER</p>
+                <p class="line online">SYSTEM ONLINE</p>
+                <p class="line gg1">Loading game library...</p>
+                <p class="line gg2">Player Connected.</p>
+                <p class="line warning">Ready to Play</p>
+            </div>
+
+            <p class="para">
+                The Bottom of the poster is clipped by its rounded parent.
+            </p>
+
+        </section>
+
+        </div>
+
+        <!-- row 2 start -->
+
+        <div id="row-2">
+
+            <section id="diagnostics-scroll">
+                <h2> <span class="inner-h2-01">03</span> Diagnostics — Scroll</h2>
+
+            <div>
+                <p class="same oo">SYSTEM CHECK: PASSED</p>
+                <p class="same">Memory ready.</p>
+                <p class="same">Graphics ready.</p>
+                <p class="same">Audio Ready.</p>
+            </div>
+
+            <p class="para">
+                Scrollbars are requested even when the content fits.
+            </p>
+        </section>
+
+        <section id="activity-log-auto">
+
+            <h2> <span class="inner-h2-02">04</span> Activity log — Auto</h2>
+            <p class="para">Short log / No overflow</p>
+            
+            
+            <div id="short-log">
+                <p class="inner-short-log-para">Game library loaded.</p>
+                <hr>
+            </div>
+
+            <p class="para">Long log / Scroll down</p>
+
+            <div id="long-log">
+
+                <p>01 / Game library loaded</p>
+                <hr>
+                <p>02 / Player joined</p>
+                <hr>
+                <p>03 / New high score</p>
+                <hr>
+                <p>04 / Bonus unlocked</p>
+                <hr>
+                <p>05 / Level completed</p>
+                <hr>
+                <p>06 / Game saved</p>
+
+            </div>
+
+            <p class="para">
+                Both logs use height: auto and max-height: 112px. Only the long log needs scrolling.
+            </p>
+        </section>
+
+        </div>
+        
+        <div id="row-3">
+
+        <section id="game-cartridges-horizontal-scroll">
+
+            <h2> <span class="inner-h2-001">05</span> Game cartridges — Horizontal scroll</h2>
+
+            <div id="main-scroll-section">
+
+                <div id="inner-div-of-main">
+
+                <div id="game-1" class="box">
+                <p>GAME 01</p>
+                <h3 class="headings-game">NEON RUN</h3>
+                <div class="line-game-1 line"></div>
+                </div>
+                
+
+                <div id="game-2" class="box">
+                    <p>GAME 02</p>
+                    <h3 class="headings-game">RALLY</h3>
+                    <div class="line-game-2 line"></div>
+                </div>
+
+                <div id="game-3" class="box">
+                    <p>GAME 03</p>
+                    <h3 class="headings-game">ORBIT</h3>
+                    <div class="line-game-3 line"></div>
+                </div>
+
+                <div id="game-4" class="box">
+                    <p>GAME 04</p>
+                    <h3 class="headings-game">TETRA</h3>
+                    <div class="line-game-4 line"></div>
+                </div>
+
+                <div id="game-5" class="box">
+                    <p>GAME 05</p>
+                    <h3 class="headings-game">NINJA</h3>
+                    <div class="line-game-5 line"></div>
+                </div>
+                </div>
+            </div>
+
+                
+            <p class="para">Scroll sideways to find GAME 05. The inner strip is wider than its parent.</p>
+
+        </section>
+
+        <section id="Leaderboard-vertical-scroll">
+
+            <h2> 
+                <span class="inner-h2-002">06</span> Leaderboard — Vertical scroll</h2>
+
+            <div id="Verticalscroll-overflow-y">
+
+                <div id="inner-Verticalscroll-overflow">
+
+                    <p>
+                        <span class="rank">01</span>
+                        <span class="names">SHADOW</span>
+                        <span class="score">9850</span>
+                    </p>
+                    
+
+                    <p>
+                        <span class="rank">02</span>
+                        <span class="names">VIPER</span>
+                        <span class="score">9200</span>
+                    </p>
+                    
+
+                    <p>
+                        <span class="rank">03</span>
+                        <span class="names">GHOST</span>
+                        <span class="score">8550</span>
+                    </p>
+                    
+
+                    <p>
+                        <span class="rank">04</span>
+                        <span class="names">NOVA</span>
+                        <span class="score">7900</span>
+                    </p>
+                    
+
+                    <p>
+                        <span class="rank">05</span>
+                        <span class="names">TITAN</span>
+                        <span class="score">7250</span>
+                    </p>
+                    
+
+                    <p>
+                        <span class="rank">06</span>
+                        <span class="names">ACE</span>
+                        <span class="score">6600</span>
+                    </p>
+                    
+
+                </div>
+
+            </div>
+
+            <p class="para vertical-scrolling-para" >Vertical scrolling works; horizontal scrolling is hidden from the user. <br> Scroll down to see the extra-wide test row.</p>
+            
+        </section>
+
+        </div>
+        
+    </main>
+
+    <footer>
+        <p>PIXEL ARCADE / CSS BOX MODEL PRACTICE</p>
+    </footer>
+
+    </div>
+</body>
+</html>

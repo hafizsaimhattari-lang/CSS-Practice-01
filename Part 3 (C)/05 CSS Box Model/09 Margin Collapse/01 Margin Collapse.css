@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: poppins;
+    color:white;
+    background-color: #18181B;
+    padding: 30px;
+}
+
+#main-part-of-ticket {
+    
+    width: 100%; 
+    max-width: 700px; 
+    margin: 0 auto;
+
+    h1 {
+        color:#FBBF24;
+        letter-spacing: 1px;
+        margin-bottom: 10px;
+    }
+
+    #main-para {
+        margin-top: 10px;
+        margin-bottom: 25px;
+    }
+
+
+    h1, #main-para {
+        text-align: center;
+    }
+
+    #ticket-01 {
+        background-color: #FEF3C7;
+        padding: 22px;
+        margin-top: 25px;
+        border-left: 8px solid #F59E0B;
+        border-radius: 10px;
+        margin-bottom: 30px;
+
+        #para-1 {
+            color:#92400E;
+            font-size: 20px;
+            font-weight:700;
+            letter-spacing: 1px;;
+        }
+
+        h2 {
+            color:#292524;
+            font-size: 27px;
+             margin: 8px 0;
+        }
+
+        #para-2 {
+            color:#292524;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+    }
+
+
+    #ticket-02{
+
+        background-color: #FEF3C7;
+        padding: 22px;
+        border-left: 8px solid #F59E0B;
+        border-radius: 10px;
+        margin-top: 20px;
+        margin-bottom: 30px;
+
+        #para-1 {
+            color:#92400E;
+            font-size: 20px;
+            font-weight:700;
+            letter-spacing: 1px;;
+        }
+
+        h2 {
+            color:#292524;
+            font-size: 27px;
+            margin: 8px 0;
+        }
+
+        #para-2 {
+            color:#292524;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+    }
+
+
+    #ticket-03 {
+
+        background-color: #FEF3C7;
+        padding: 22px;
+        border-left: 8px solid #F59E0B;
+        border-radius: 10px;
+        margin-top: 10px;
+
+        #para-1 {
+
+            color:#92400E;
+            font-size: 20px;
+            font-weight:700;
+            letter-spacing: 1px;;
+        }
+
+        h2 {
+            color:#292524;
+            font-size: 27px;
+             margin: 8px 0 ;
+        }
+
+        #para-2 {
+            color:#292524;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+    }
+}

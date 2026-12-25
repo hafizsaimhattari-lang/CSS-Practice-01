@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: #EAE4D8;
+    font-family: Poppins;
+}
+main {
+    padding:24px;
+    width: 100%;
+    max-width: 600px;
+}
+#main-heading{ 
+    color:#3F3528;
+    letter-spacing: 1px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgb(62, 0, 0);
+    width: 400px;
+    margin-bottom: 15px;
+}
+
+.label {
+    width: min-content;
+    background-color: #69533B;
+    color:#FFF3DC;
+    padding: 12px;
+    border-radius: 10px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 5px;
+    height: min-content;
+}
+
+

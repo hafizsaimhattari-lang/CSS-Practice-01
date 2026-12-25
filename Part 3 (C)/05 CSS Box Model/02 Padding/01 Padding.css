@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color:#e2e8f0;
+    margin:10px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.card {
+    background-color:white;
+    width: 340px;
+    height: 460px;
+    padding:15px;
+    border-radius: 15px;
+
+    .card-header {
+        background-image:linear-gradient(to top left, #312e81, #9333ea);
+        padding:30px 15px;
+        text-align:center;
+        border-radius:15px 15px 0 0;
+        margin: -15px -15px 15px -15px;
+
+
+        h1 {
+            color:White;
+            margin-bottom:5px;
+        }
+
+        p {
+            color:White;
+            font-size:20px;
+        }
+
+    }
+
+    .card-body {
+        padding:10px 10px 10px 10px;
+
+        h2 {
+            margin-bottom:15px;
+
+            
+        }
+
+        .description {
+            color:#475569;
+            margin-bottom:15px;
+
+        }
+
+        .course {
+            background-color:#eef2ff;
+            padding:10px 10px 10px 10px;
+            width:auto;
+            border-radius:5px;
+            font-size:18px;
+            color:#4338ca;
+            font-weight:bold;
+            margin-left:-3px;
+        }
+
+        button {
+            margin-top:15px;
+            background-color:#4338ca;
+            border:none;
+            padding:15px 25px;
+            color:white;
+            border-radius:10px;
+            font-size:large;;
+            font-weight:bold;
+            margin-bottom:5px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+
+    }
+
+}
